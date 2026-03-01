@@ -8,25 +8,49 @@
       justify-content: center;
       align-items: center;
       height: 100vh;
-      gap: 40px;
+      gap: 60px;
       font-family: Arial, sans-serif;
+      background: #0f172a;
     }
-    a img {
-      width: 80px;
+
+    .profile {
+      text-align: center;
+      color: white;
+      font-size: 14px;
+    }
+
+    .profile img {
+      width: 90px;
+      cursor: pointer;
       transition: transform 0.2s;
     }
-    a img:hover {
+
+    .profile img:hover {
       transform: scale(1.1);
+    }
+
+    .hint {
+      margin-top: 8px;
+      opacity: 0.8;
+      font-size: 13px;
     }
   </style>
 </head>
 <body>
-  <a href="https://github.com/GokulB2003" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub">
-  </a>
 
-  <!-- <a href="https://linkedin.com/in/GokulB2003" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
-  </a> -->
+  <div class="profile">
+    <a href="https://github.com/GokulB2003" target="_blank" title="Click here to go to GitHub profile">
+      <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub">
+    </a>
+    <div class="hint">Click here to go to the profile</div>
+  </div>
+
+  <!-- <div class="profile">
+    <a href="https://linkedin.com/in/your-linkedin-username" target="_blank" title="Click here to go to LinkedIn profile">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+    </a>
+    <div class="hint">Click here to go to the profile</div>
+  </div> -->
+
 </body>
 </html>
